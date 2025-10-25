@@ -1,0 +1,90 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.quiz-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+button {
+  background: #4facfe;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px 5px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00c6ff;
+}
+
+input {
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  width: 80%;
+}
+
+#quizScreen {
+  text-align: left;
+}
+
+.option {
+  background: #f3f3f3;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.option:hover {
+  background: #e0e0e0;
+}
+
+.correct {
+  background-color: #b9f6ca;
+}
+
+.wrong {
+  background-color: #ff8a80;
+}
+
+#progress-bar {
+  background: #ddd;
+  border-radius: 10px;
+  height: 10px;
+  margin-bottom: 10px;
+}
+
+#progress-fill {
+  background: #4facfe;
+  height: 10px;
+  width: 0%;
+  border-radius: 10px;
+  transition: width 0.3s;
+}
+
+#feedback {
+  font-weight: bold;
+  text-align: center;
+}
+
+.quiz-buttons {
+  display: flex;
+  justify-content: space-between;
+}
